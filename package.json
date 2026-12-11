@@ -1,0 +1,14 @@
+{
+  "type": "module",
+  "dependencies": {
+    "@langchain/community": "^1.0.7",
+    "@langchain/core": "^1.1.4",
+    "@toon-format/toon": "^1.0.0",
+    "@chroma-core/default-embed": "^0.1.8",
+    "@langchain/openai": "^0.6.11",
+    "axios": "^1.13.2",
+    "cheerio": "^1.1.2",
+    "langchain": "^1.1.5",
+    "zod": "^4.1.13"
+  }
+}
